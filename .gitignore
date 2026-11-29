@@ -1,0 +1,7 @@
+__pycache__/
+out/
+segA.mp4
+segB.mp4
+lastframe.png
+check*.png
+final-*.png
